@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>JS Final Project</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f5f5f5;color:#333;}
+nav{background:#2c3e50;padding:15px;position:sticky;top:0;z-index:100;}
+nav a{color:yellow,lightgray;margin-right:15px;text-decoration:none;font-weight:bold;}
+nav a:hover{color:red,orange;}
+section{background:green;padding:20px;margin:15px;border-radius:8px;box-shadow:0 3px 8px rgba(0,0,0,0.2);}
+footer{background:#34495e;color:yellow;text-align:center;padding:15px;margin-top:20px;}
+img.profile{width:150px;border-radius:50%;display:block;margin:10px 0;}
+button,input,select{padding:6px;margin:5px;border-radius:4px;}
+.box{width:150px;height:50px;background:blue;color:green;display:flex;align-items:center;justify-content:center;transition:0.3s;cursor:pointer;}
+ul{line-height:1.6;}
+h2,h3{margin-top:0;}
+@media(max-width:600px){nav a{display:block;margin:5px 0;}}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<a href="#about">About Us</a>
+<a href="#ch7">Chapter 7</a>
+<a href="#ch8">Chapter 8</a>
+<a href="#ch9">Chapter 9</a>
+</nav>
+
+<!-- ABOUT US -->
+<section id="about">
+<h2>About Me</h2>
+<img src="sawir/WhatsApp Image 2026-01-07 at 7.04.05 AM.jpeg" class="profile" alt="Profile Photo">
+<p><b>Name:</b> Fathi Axmed</p>
+<p><b>ID:</b>C5240037</p>
+<p><b>University:</b> jamhuuriya University/p>
+<p><b>Phone:</b> +2520770883029</p>
+
+<h3>Skills</h3>
+<ul>
+<li>HTML & CSS</li>
+<li>JavaScript</li>
+<li>multi meadia</li>
+<li>Designer</li>
+
+</ul>
+</section>
+
+<!-- CHAPTER 7 -->
+<section id="ch7">
+<h2>Chapter 7 – Objects</h2>
+<p id="objectOutput"></p>
+</section>
+
+<!-- CHAPTER 8 -->
+<section id="ch8">
+<h2 id="title">Chapter 8 – DOM Selection</h2>
+<p class="text">Text One</p>
+<p class="text">Text Two</p>
+<div class="box">Hover Me</div>
+<ul id="list"><li>Item 1</li><li>Item 2</li><li>Item 3</li></ul>
+</section>
+
+<!-- CHAPTER 9 -->
+<section id="ch9">
+<h2>Chapter 9 – JavaScript Events</h2>
+<button id="btn1">Click</button>
+<button id="btn2">Double Click</button><br>
+<input type="text" id="focus" placeholder="Focus here">
+<input type="text" id="blurInput" placeholder="Blur here"><br>
+<form id="form"><button type="submit">Submit</button></form>
+<select id="select"><option>One</option><option>Two</option></select>
+</section>
+
+<footer>
+<p>© 2026 JavaScript Final Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
